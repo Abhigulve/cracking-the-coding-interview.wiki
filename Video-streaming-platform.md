@@ -58,17 +58,17 @@
 					to_time
 					from_time
 
-			Cache :- Distributed cache/can talk at time of scalabilty
+		Cache :- Distributed cache/can talk at time of scalabilty
 				mediaId
 				to_time
 				from_time
 				chunk
 			
-			Monitring :- Graphana 
-			tracing :- kibana
-			logging :- elasticserach
+		Monitring :- Graphana 
+		tracing :- kibana
+		logging :- elasticserach
 
-			Deployment tools :-
+		Deployment tools :-
 				Docker 
 				Kubernetis
 				Jenkins
@@ -77,8 +77,8 @@
 			Proxy
 			API Gateway
 
-			scalabilty :-
-				Mutilnode deployment
+		scalabilty :-
+			Mutilnode deployment
 				Datastore level duplication/Multi region file storage/bucket level devide
 				CDN 
 					Pull
