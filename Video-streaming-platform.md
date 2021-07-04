@@ -1,5 +1,3 @@
-Video streaing platform 
-
 		requirements :-
 			
 			1. user can upload video
